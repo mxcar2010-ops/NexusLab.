@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nexus Lab",
+  "description": "Plataforma educativa gamificada con IA para Física, Matemáticas y Química.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
